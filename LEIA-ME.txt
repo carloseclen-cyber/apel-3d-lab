@@ -1,0 +1,38 @@
+APEL 3D LAB — VERSÃO PHP + MYSQL LOCAL
+
+REQUISITOS
+- XAMPP (Apache + MySQL) ou ambiente equivalente
+- PHP 8.1+ com extensões PDO MySQL, Fileinfo
+- MySQL/MariaDB
+
+INSTALAÇÃO NO XAMPP
+1. Extraia a pasta apel-3d-lab-mysql para C:\xampp\htdocs\apel-3d-lab-mysql
+2. Abra o XAMPP e inicie Apache e MySQL.
+3. Acesse http://localhost/phpmyadmin
+4. Importe o arquivo database.sql (ele cria o banco apel_3d_lab e as tabelas).
+5. Copie config.example.php para config.php. Ajuste host, banco, usuário e senha do MySQL.
+6. Confira se a pasta uploads tem permissão de escrita pelo Apache.
+7. Acesse http://localhost/apel-3d-lab-mysql/criar-admin.php
+8. Crie o administrador principal usando carloseduardoclen@gmail.com e defina uma senha forte.
+9. APAGUE criar-admin.php depois de criar o administrador.
+10. Abra http://localhost/apel-3d-lab-mysql/
+
+PERFIS E PERMISSÕES
+- admin: controle total; gerencia produtos e usuários; pode promover usuários a gerente ou cliente.
+- manager: gerencia produtos (adicionar, editar e excluir); não administra usuários nem configurações críticas.
+- customer: vê a loja, abre detalhes e acessa a própria conta. Não vê o painel.
+
+SEGURANÇA IMPLEMENTADA
+- Senhas armazenadas com password_hash/password_verify.
+- Sessões PHP e regeneração do ID ao autenticar.
+- Proteção CSRF nos formulários POST.
+- Consultas preparadas PDO.
+- Novos cadastros recebem sempre o perfil customer.
+- Acesso administrativo verificado no servidor, não apenas escondido na interface.
+- Upload valida MIME e extensão permitida.
+
+OBSERVAÇÕES
+- Este é um projeto local inicial, não uma instalação pronta para publicar na internet.
+- Google Login/2FA, gestão avançada de pedidos, histórico de dispositivos, endereços e painel completo de configurações ainda não foram conectados.
+- O checkout desta base abre o WhatsApp com mensagem do produto. O carrinho multi-itens e registro de pedidos serão a próxima etapa.
+- Faça backup do banco e da pasta uploads.

@@ -1,0 +1,85 @@
+.panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 26px;
+  margin: 35px auto;
+}
+.panel h1 {
+  font-size: clamp(30px, 4vw, 44px);
+  letter-spacing: -1.8px;
+}
+.panel form label {
+  display: grid;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 14px 0;
+}
+.panel input,
+.panel select,
+.panel textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 11px;
+  background: white;
+  color: var(--ink);
+}
+.panel .notice {
+  background: #f4ead8;
+  padding: 12px;
+  border-radius: 8px;
+}
+.panel button:not(.btn) {
+  border: 0;
+  background: var(--green);
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+.panel a:not(.btn) {
+  color: var(--green-dark);
+}
+.panel .table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.panel .table td,
+.panel .table th {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.admin-row form {
+  margin: 0;
+}
+.admin-row .light-btn {
+  padding: 8px;
+}
+.admin-row {
+  flex-wrap: wrap;
+}
+.admin-layout .settings-pane {
+  min-width: 0;
+}
+@media (max-width: 600px) {
+  .header nav.open {
+    flex-wrap: wrap;
+  }
+  .header nav .mobile-account {
+    display: inline-block;
+  }
+  .panel {
+    padding: 16px;
+  }
+  .panel .table {
+    display: block;
+    overflow: auto;
+  }
+}
+@media (min-width: 601px) {
+  .header nav .mobile-account {
+    display: none;
+  }
+}

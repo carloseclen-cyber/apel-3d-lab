@@ -1,0 +1,10 @@
+APEL 3D LAB — ATUALIZAÇÃO
+
+Se o site já estiver instalado, faça backup da pasta e do banco antes de atualizar.
+Copie os arquivos deste ZIP para C:\xampp\htdocs\apel-3d-lab.
+Preserve seu config.php e a pasta uploads existente. O ZIP não contém config.php.
+Não reimporte database.sql em uma instalação existente.
+
+Entre como administrador e abra Configurações para editar as opções da loja.
+No painel, adicione ou edite um produto e selecione várias imagens.
+O PHP deve permitir uploads múltiplos e a pasta uploads deve ser gravável.
